@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temprature Converter</title>
+  </head>
+  <body class="box-border w-[100%] flex flex-col justify-center">
+   <div id="main" class="max-w-[450px] min-h-[21.4rem] bg-amber-50 p-[2rem] shadow-2xl shadow-slate-950 flex flex-col items-center rounded-[5px]">
+
+
+    <!-- Codes start Here -->
+
+
+    <h1>Temrature Converter</h1>
+    
+
+    <!-- Input -->
+
+    <input type="number" id="inputValue" value="0" class="h-[3rem] w-[15rem] rounded-[5px] border-2 border-amber-200 text-[2rem] text-center focus:outline-none mt-[.8rem] mb-[.5rem]"> <br>
+
+    <!-- Forrm start here -->
+
+
+    <form action="#" class="text-[1.5rem] leading-6">
+      <input type="radio" id="toFarren" name="radioBtn" class="hover:cursor-pointer transform scale-150 appearance-none w-3 h-3 border border-gray-400 rounded-full checked:bg-blue-800">
+      <label for="toFarren">Celcius → Fahreneit</label><br>
+
+      <input type="radio" id="toCelcius" name="radioBtn" class="hover:cursor-pointer transform scale-150 appearance-none w-3 h-3 border border-gray-400 rounded-full checked:bg-blue-800">
+      <label for="toFarren">Fahreneit → Celcius</label> <br>
+    </form>
+
+
+    <button type="submit" id="submit" class="mt-[1rem]">submit</button>
+
+
+    <!-- Result section -->
+
+    <span id="result" class="mt-[.8rem]"></span>
+   </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
